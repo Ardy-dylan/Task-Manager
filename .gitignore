@@ -1,0 +1,10 @@
+# https://dart.dev/tools/private-files
+# Created by `dart pub`
+.dart_tool/
+
+# Runtime data (generated when the app runs)
+tasks.json
+
+# Non-project files
+code_resume.txt
+PROJECT_CONTEXT.md
